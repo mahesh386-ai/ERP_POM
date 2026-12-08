@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "mahesh": "npx playwright test tests/login.spec.ts"
+    "mahesh": "npx playwright test tests/login.spec.ts",
+    "jayanth": "npx playwright test tests/APITEST.spec.ts"
   },
   "keywords": [],
   "author": "",
